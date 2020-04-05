@@ -12,10 +12,10 @@ Après une mise à jour sur l'état du projet, le temps alloué et la redéfinit
 ### Réunion entre le groupe et l'enseignant :
 Mise à jour sur l'état actuel du projet. Ajout de la caméra et difficultés sur l'utilisation de codeDom.
 
-###Tâches Réalisées :
-###Jonas Vallat :
+### Tâches Réalisées :
+#### Jonas Vallat :
 - Ajout de la rotation de la caméra
 - Corrections de bugs d'affichage de la fonction avec les sphères.
 
-###David Rhis :
+#### David Rhis :
 - Recherches pour la méthode avec un ojet avec un shader
