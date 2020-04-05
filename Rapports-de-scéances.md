@@ -1,6 +1,19 @@
 # Description
 Cette page décrit le contenu des séances avec l’enseignant sur l'état du projet. Elle décrit aussi les décision prises entre les deux élèves travaillant sur le projet. 
 
+## 06.04.2020
+### Réunion entre le groupe et l'enseignant :
+-
+
+### Tâches Réalisées :
+#### Jonas Vallat :
+- Traitement d'opérations simples avec codeDom. A améliorer.
+- Amélioration de l'efficacité de la méthode des sphères.
+
+#### David Rhis :
+- Affichage d'une fonction avec un seul objet.
+- Utilisation d'un shader pour cet objet. A améliorer.
+
 ## 30.03.2020
 ### Réunion entre le groupe et l'enseignant :
 Mise à jour sur l'état actuel du projet. Ajout de la caméra et difficultés sur l'utilisation de codeDom.
@@ -11,7 +24,8 @@ Mise à jour sur l'état actuel du projet. Ajout de la caméra et difficultés s
 - Corrections de bugs d'affichage de la fonction avec les sphères.
 
 #### David Rhis :
-- Recherches pour la méthode avec un ojet avec un shader
+- Recherches pour la méthode avec un seul objet avec un shader
+- Création d'une nouvelle scènes avec les objets de base nécessaires.
 
 ## 24.03.2020
 ### Réunion entre le groupe et l'enseignant :
