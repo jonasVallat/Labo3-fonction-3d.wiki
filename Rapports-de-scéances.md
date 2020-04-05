@@ -7,3 +7,15 @@ L'état du projet ainsi que les objectifs à ce moment ont été expliqués à l
 
 ### Réunion entre les deux membres du groupe :
 Après une mise à jour sur l'état du projet, le temps alloué et la redéfinition des objectifs, il a été décidé que chacun s'occuperait d'une des deux fonctionnalités pour l'instant. Jonas Vallat s'occupe donc de la méthode avec des sphères et David Rihs de celle des shaders. Une fois les deux méthodes fonctionnelles, nous déciderons d'une méthode de comparaison.
+
+## 30.03.2020
+### Réunion entre le groupe et l'enseignant :
+Mise à jour sur l'état actuel du projet. Ajout de la caméra et difficultés sur l'utilisation de codeDom.
+
+###Tâches Réalisées :
+####Jonas Vallat :
+- Ajout de la rotation de la caméra
+- Corrections de bugs d'affichage de la fonction avec les sphères.
+
+####David Rhis :
+- Recherches pour la méthode avec un ojet avec un shader
