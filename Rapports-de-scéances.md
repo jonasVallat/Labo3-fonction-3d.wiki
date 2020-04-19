@@ -1,9 +1,23 @@
 # Description
 Cette page décrit le contenu des séances avec l’enseignant sur l'état du projet. Elle décrit aussi les décision prises entre les deux élèves travaillant sur le projet. 
 
+## 19.04.2020
+### Réunion entre le groupe et l'enseignant :
+- 
+
+### Tâches Réalisées :
+#### Jonas Vallat :
+- utilisation de codeDom, trop lent, remplacé par System.Data.DataTable
+- utilisation de System.Data.DataTable pour lire les entrées de l'utilisateur
+- Tests sur le projet, recherche et correction de défauts
+
+#### David Rhis :
+- Modification du shader de surface. Ajout d'une grille
+- Mise en commun des deux scenes
+
 ## 06.04.2020
 ### Réunion entre le groupe et l'enseignant :
--
+- 
 
 ### Tâches Réalisées :
 #### Jonas Vallat :
