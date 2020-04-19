@@ -2,8 +2,6 @@
 Cette page décrit le contenu des séances avec l’enseignant sur l'état du projet. Elle décrit aussi les décision prises entre les deux élèves travaillant sur le projet. 
 
 ## 19.04.2020
-### Réunion entre le groupe et l'enseignant :
-- 
 
 ### Tâches Réalisées :
 #### Jonas Vallat :
