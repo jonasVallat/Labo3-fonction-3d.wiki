@@ -1,6 +1,19 @@
 # Description
 Cette page décrit le contenu des séances avec l’enseignant sur l'état du projet. Elle décrit aussi les décision prises entre les deux élèves travaillant sur le projet. 
 
+## 27.04.2020
+
+### Tâches Réalisées :
+#### Jonas Vallat :
+- utilisation du "dropDown" pour la méthode des sphères
+- modification de la fonction "Evaluation" pour l'utilisation du dropDown
+- Correction de bugs
+
+#### David Rhis :
+- utilisation du "dropDown" pour la méthode de surface
+- nettoyage du code/projet
+- Ajout de commentaires
+
 ## 19.04.2020
 
 ### Tâches Réalisées :
