@@ -1,6 +1,16 @@
 # Description
 Cette page décrit le contenu des séances avec l’enseignant sur l'état du projet. Elle décrit aussi les décision prises entre les deux élèves travaillant sur le projet. 
 
+## 04.05.2020
+
+### Tâches Réalisées :
+#### Jonas Vallat :
+- implémentation de la méthode avec un mesh et des vertices
+
+#### David Rhis :
+- modification de la skybox
+- modification du shader de la méthode surface
+
 ## 27.04.2020
 
 ### Tâches Réalisées :
