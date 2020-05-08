@@ -1,6 +1,17 @@
 # Description
 Cette page décrit le contenu des séances avec l’enseignant sur l'état du projet. Elle décrit aussi les décision prises entre les deux élèves travaillant sur le projet. 
 
+## 08.05.2020
+
+### Tâches Réalisées :
+#### Jonas Vallat :
+- Refait la méthode avec un mesh et des vertices (marche mieux mais problèmes avec le shader)
+
+#### David Rhis :
+- tests/corrections
+- nettoyage du code
+- ajout de commentaires
+
 ## 04.05.2020
 
 ### Tâches Réalisées :
