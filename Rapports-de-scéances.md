@@ -6,10 +6,11 @@ Cette page décrit le contenu des séances avec l’enseignant sur l'état du pr
 ### Tâches Réalisées :
 #### Jonas Vallat :
 - Refait la méthode avec un mesh et des vertices (marche mieux mais problèmes avec le shader)
+- nettoyage du code
 
 #### David Rhis :
+- amélioration de la vitesse de la méthode de "terrain"
 - tests/corrections
-- nettoyage du code
 - ajout de commentaires
 
 ## 04.05.2020
